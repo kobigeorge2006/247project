@@ -21,4 +21,14 @@ public class HomeController {
     private void goToVolunteerApplication() throws IOException {
         App.setRoot("volunteerapplication");
     }
+
+    @FXML
+    private void goToRequests() throws IOException {
+        App.setRoot("requests");
+    }
+
+    @FXML
+    private void goToRequestDetails() throws IOException {
+        App.setRoot("requestdetails");
+    }
 }

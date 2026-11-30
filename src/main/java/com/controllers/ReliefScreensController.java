@@ -47,6 +47,7 @@ public class ReliefScreensController {
                     App.setRoot("volunteerapplication");
             case "welcometotheteam" -> App.setRoot("welcometotheteam");
             case "requestdetails" -> App.setRoot("requestdetails");
+            case "request-assigned" -> App.setRoot("requestclaimed");
             case "login" -> App.setRoot("login");
             default -> throw new IllegalArgumentException(
                     "Unknown relief screen: " + destination);
