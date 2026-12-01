@@ -5,7 +5,9 @@ import com.model.HurricaneReliefSystem;
 import java.io.IOException;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
+import javafx.fxml.FXMLLoader;
 import javafx.scene.Node;
+import javafx.scene.Parent;
 import javafx.scene.control.Label;
 import javafx.scene.control.PasswordField;
 import javafx.scene.control.TextField;
@@ -57,6 +59,14 @@ public class ReliefScreensController {
     @FXML
     private void submitApplication() throws IOException {
         App.setRoot("applicationreceived");
+    }
+
+    @FXML
+    private void submitVolunteerApplication() throws IOException {
+        FXMLLoader loader = App.createFXMLLoader(
+                "/com/fxml/volunteerapplied.fxml");
+        Parent root = loader.load();
+        App.setRoot(root);
     }
 
     @FXML

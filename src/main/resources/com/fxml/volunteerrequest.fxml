@@ -6,6 +6,7 @@
 
 <BorderPane xmlns="http://javafx.com/javafx/21"
             xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.controllers.ReliefScreensController"
             stylesheets="@styles.css"
             prefWidth="1280"
             prefHeight="960"
@@ -367,6 +368,7 @@
                                maxHeight="19"/>
 
                         <Button text="Submit application"
+                                onAction="#submitVolunteerApplication"
                                 styleClass="primary-button"
                                 minHeight="46"
                                 prefHeight="46"

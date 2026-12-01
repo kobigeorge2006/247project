@@ -6,6 +6,7 @@
 
 <BorderPane xmlns="http://javafx.com/javafx/21"
             xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.controllers.HomeController"
             stylesheets="@styles.css"
             prefWidth="1280"
             prefHeight="960"
@@ -317,6 +318,7 @@
 
                             <Button text="Request assistance"
                                     userData="Request volunteer help"
+                                    onAction="#goToAssistanceRequest"
                                     styleClass="primary-button"
                                     minHeight="46"
                                     prefHeight="46"
@@ -405,6 +407,7 @@
 
                             <Button text="Join the program"
                                     userData="Volunteer application"
+                                    onAction="#goToVolunteerApplication"
                                     styleClass="primary-button"
                                     minHeight="46"
                                     prefHeight="46"

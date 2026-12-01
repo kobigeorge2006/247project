@@ -5,6 +5,7 @@
 
 <BorderPane xmlns="http://javafx.com/javafx/21"
             xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.controllers.AssistanceRequestSubmittedController"
             stylesheets="@styles.css"
             prefWidth="1280"
             prefHeight="960"
