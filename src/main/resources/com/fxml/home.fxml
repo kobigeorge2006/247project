@@ -4,451 +4,270 @@
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
 
-<BorderPane xmlns="http://javafx.com/javafx/21"
+<BorderPane xmlns="http://javafx.com/javafx"
             xmlns:fx="http://javafx.com/fxml/1"
             fx:controller="com.controllers.HomeController"
-            stylesheets="@styles.css"
             prefWidth="1280"
             prefHeight="960"
-            styleClass="app-root">
+            style="-fx-background-color: #F4F6F9; -fx-font-family: 'System';">
+
+    <!-- SIDEBAR -->
     <left>
-        <VBox styleClass="sidebar"
-              spacing="20"
-              minWidth="224"
+        <VBox minWidth="224"
               prefWidth="224"
-              maxWidth="224">
+              maxWidth="224"
+              spacing="20"
+              style="-fx-background-color: #10182C;">
+
+            <padding>
+                <Insets top="24" right="24" bottom="24" left="24"/>
+            </padding>
+
             <Label text="CHH"
-                   styleClass="design-label, text-30-semibold-white"
-                   wrapText="true"
-                   alignment="TOP_LEFT"
-                   textOverrun="CLIP"
-                   minHeight="44"
-                   prefHeight="44"
-                   maxHeight="44"/>
+                   style="-fx-font-size: 30px; -fx-font-weight: bold; -fx-text-fill: white;"/>
 
             <Label text="Carolina&#10;Hurricane Helper"
-                   styleClass="design-label, text-15-semibold-white"
-                   wrapText="true"
-                   alignment="TOP_LEFT"
-                   textOverrun="CLIP"
-                   minWidth="176"
-                   prefWidth="176"
-                   maxWidth="176"
-                   minHeight="44"
-                   prefHeight="44"
-                   maxHeight="44"/>
+                   style="-fx-font-size: 15px; -fx-font-weight: bold; -fx-text-fill: white;"/>
 
-            <VBox spacing="6"
-                  minWidth="176"
-                  prefWidth="176"
-                  maxWidth="176"
-                  minHeight="400"
-                  prefHeight="400"
-                  maxHeight="400">
+            <VBox spacing="6">
                 <Label text="FIND SUPPORT"
-                       styleClass="design-label, text-10-semibold-99ACC8"
-                       wrapText="true"
-                       alignment="TOP_LEFT"
-                       textOverrun="CLIP"
-                       minHeight="15"
-                       prefHeight="15"
-                       maxHeight="15"/>
+                       style="-fx-font-size: 10px; -fx-font-weight: bold; -fx-text-fill: #99ACC8;"/>
 
                 <Button text="Home"
-                        userData="Home"
                         onAction="#goHome"
-                        styleClass="nav-button, nav-button-selected"
-                        minWidth="176"
-                        prefWidth="176"
-                        maxWidth="176"
-                        minHeight="46"
+                        maxWidth="Infinity"
                         prefHeight="46"
-                        maxHeight="46"/>
+                        alignment="CENTER_LEFT"
+                        style="-fx-background-color: #FFFBD9; -fx-background-radius: 8; -fx-text-fill: #10182C; -fx-font-size: 14px; -fx-font-weight: bold; -fx-padding: 0 12; -fx-cursor: hand;"/>
 
                 <Button text="Find shelter"
-                        userData="Nearby shelters"
                         onAction="#goToShelters"
-                        styleClass="nav-button"
-                        minWidth="176"
-                        prefWidth="176"
-                        maxWidth="176"
-                        minHeight="46"
+                        maxWidth="Infinity"
                         prefHeight="46"
-                        maxHeight="46"/>
+                        alignment="CENTER_LEFT"
+                        style="-fx-background-color: transparent; -fx-text-fill: #D4DDEE; -fx-font-size: 14px; -fx-padding: 0 12; -fx-cursor: hand;"/>
 
                 <Button text="Storm updates"
-                        userData="Storm updates"
-                        styleClass="nav-button"
-                        minWidth="176"
-                        prefWidth="176"
-                        maxWidth="176"
-                        minHeight="46"
+                        maxWidth="Infinity"
                         prefHeight="46"
-                        maxHeight="46"/>
+                        alignment="CENTER_LEFT"
+                        style="-fx-background-color: transparent; -fx-text-fill: #D4DDEE; -fx-font-size: 14px; -fx-padding: 0 12; -fx-cursor: hand;"/>
 
                 <Label text="VOLUNTEER"
-                       styleClass="design-label, text-10-semibold-99ACC8"
-                       wrapText="true"
-                       alignment="TOP_LEFT"
-                       textOverrun="CLIP"
-                       minHeight="15"
-                       prefHeight="15"
-                       maxHeight="15"/>
+                       style="-fx-font-size: 10px; -fx-font-weight: bold; -fx-text-fill: #99ACC8;">
+                    <VBox.margin>
+                        <Insets top="12"/>
+                    </VBox.margin>
+                </Label>
 
                 <Button text="Browse requests"
-                        userData="Browse requests"
-                        styleClass="nav-button"
-                        minWidth="176"
-                        prefWidth="176"
-                        maxWidth="176"
-                        minHeight="46"
+                        maxWidth="Infinity"
                         prefHeight="46"
-                        maxHeight="46"/>
+                        alignment="CENTER_LEFT"
+                        onAction="#goToRequests"
+                        style="-fx-background-color: transparent; -fx-text-fill: #D4DDEE; -fx-font-size: 14px; -fx-padding: 0 12; -fx-cursor: hand;"/>
 
                 <Button text="My requests"
-                        userData="My requests"
-                        styleClass="nav-button"
-                        minWidth="176"
-                        prefWidth="176"
-                        maxWidth="176"
-                        minHeight="46"
+                        maxWidth="Infinity"
                         prefHeight="46"
-                        maxHeight="46"/>
+                        alignment="CENTER_LEFT"
+                        style="-fx-background-color: transparent; -fx-text-fill: #D4DDEE; -fx-font-size: 14px; -fx-padding: 0 12; -fx-cursor: hand;"/>
 
                 <Button text="Volunteer program"
-                        userData="Volunteer application"
-                        styleClass="nav-button"
-                        minWidth="176"
-                        prefWidth="176"
-                        maxWidth="176"
-                        minHeight="46"
+                        maxWidth="Infinity"
                         prefHeight="46"
-                        maxHeight="46"/>
+                        alignment="CENTER_LEFT"
+                        style="-fx-background-color: transparent; -fx-text-fill: #D4DDEE; -fx-font-size: 14px; -fx-padding: 0 12; -fx-cursor: hand;"/>
             </VBox>
 
-            <Region minHeight="0"
-                    VBox.vgrow="ALWAYS"/>
+            <Region VBox.vgrow="ALWAYS"/>
 
             <VBox spacing="8"
-                  styleClass="account-box, panel-1C2943-12-8-plain"
-                  minWidth="176"
-                  prefWidth="176"
-                  maxWidth="176"
                   minHeight="95"
-                  prefHeight="95"
-                  maxHeight="95">
-                <Label text="YOUR ACCOUNT"
-                       styleClass="design-label, text-10-semibold-caption"
-                       wrapText="true"
-                       alignment="TOP_LEFT"
-                       textOverrun="CLIP"
-                       minHeight="15"
-                       prefHeight="15"
-                       maxHeight="15"/>
+                  style="-fx-background-color: #1C2943; -fx-background-radius: 8;">
+                <padding>
+                    <Insets top="12" right="12" bottom="12" left="12"/>
+                </padding>
 
-                <Hyperlink text="Sign in / Register"
-                           userData="Sign in"
-                           styleClass="text-link"/>
+                <Label text="YOUR ACCOUNT"
+                       style="-fx-text-fill: #A6B4D0; -fx-font-size: 10px; -fx-font-weight: bold;"/>
+
+                <Button text="My account"
+                        style="-fx-background-color: transparent; -fx-text-fill: white; -fx-font-size: 13px; -fx-padding: 0; -fx-cursor: hand;"/>
             </VBox>
 
             <Label text="Help starts with&#10;our community."
-                   styleClass="design-label, text-13-regular-caption"
-                   wrapText="true"
-                   alignment="TOP_LEFT"
-                   textOverrun="CLIP"
-                   minWidth="176"
-                   prefWidth="176"
-                   maxWidth="176"
-                   minHeight="38"
-                   prefHeight="38"
-                   maxHeight="38"/>
+                   style="-fx-text-fill: #A6B4D0; -fx-font-size: 13px;"/>
         </VBox>
     </left>
 
+    <!-- MAIN CONTENT -->
     <center>
         <ScrollPane fitToWidth="true"
-                    hbarPolicy="AS_NEEDED"
-                    vbarPolicy="AS_NEEDED"
-                    styleClass="page-scroll">
+                    hbarPolicy="NEVER"
+                    style="-fx-background: #F4F6F9; -fx-background-color: #F4F6F9; -fx-padding: 0;">
+
             <content>
-                <VBox spacing="24"
-                      minWidth="1056"
-                      prefWidth="1056"
-                      minHeight="960"
-                      styleClass="main-content">
+                <VBox spacing="24">
+                    <padding>
+                        <Insets top="40" right="40" bottom="40" left="40"/>
+                    </padding>
+
                     <Label text="CAROLINA HURRICANE HELPER  /  HOME"
-                           styleClass="design-label, text-11-semibold-muted"
-                           wrapText="true"
-                           alignment="TOP_LEFT"
-                           textOverrun="CLIP"
-                           minHeight="16"
-                           prefHeight="16"
-                           maxHeight="16"/>
+                           style="-fx-text-fill: #637084; -fx-font-size: 11px; -fx-font-weight: bold;"/>
 
                     <Label text="How can we help today?"
-                           styleClass="design-label, text-32-semibold-navy"
                            wrapText="true"
-                           alignment="TOP_LEFT"
-                           textOverrun="CLIP"
-                           minWidth="976"
-                           prefWidth="976"
-                           maxWidth="976"
-                           minHeight="46"
-                           prefHeight="46"
-                           maxHeight="46"/>
+                           style="-fx-text-fill: #10182C; -fx-font-size: 32px; -fx-font-weight: bold;"/>
 
                     <Label text="Find support, coordinate requests, and help your community recover."
-                           styleClass="design-label, text-16-regular-muted"
                            wrapText="true"
-                           alignment="TOP_LEFT"
-                           textOverrun="CLIP"
-                           minWidth="976"
-                           prefWidth="976"
-                           maxWidth="976"
-                           minHeight="24"
-                           prefHeight="24"
-                           maxHeight="24"/>
+                           style="-fx-text-fill: #637084; -fx-font-size: 16px;"/>
 
-                    <VBox spacing="6"
-                          styleClass="panel-yellow-20-12-plain"
-                          minWidth="976"
-                          prefWidth="976"
-                          maxWidth="976"
-                          minHeight="100"
-                          prefHeight="100"
-                          maxHeight="100">
+                    <!-- STORM NOTICE -->
+                    <VBox spacing="8"
+                          style="-fx-background-color: #FFFBD9; -fx-background-radius: 12;">
+                        <padding>
+                            <Insets top="20" right="20" bottom="20" left="20"/>
+                        </padding>
+
                         <Label text="Storm information"
-                               styleClass="design-label, text-16-semibold-navy"
-                               wrapText="true"
-                               alignment="TOP_LEFT"
-                               textOverrun="CLIP"
-                               minHeight="24"
-                               prefHeight="24"
-                               maxHeight="24"/>
+                               style="-fx-text-fill: #10182C; -fx-font-size: 16px; -fx-font-weight: bold;"/>
 
                         <Label text="Check the latest official advisories before planning travel or assistance."
-                               styleClass="design-label, text-14-regular-muted"
                                wrapText="true"
-                               alignment="TOP_LEFT"
-                               textOverrun="CLIP"
-                               minWidth="936"
-                               prefWidth="936"
-                               maxWidth="936"
-                               minHeight="24"
-                               prefHeight="24"
-                               maxHeight="24"/>
+                               style="-fx-text-fill: #637084; -fx-font-size: 14px;"/>
                     </VBox>
 
-                    <HBox spacing="24"
-                          minWidth="976"
-                          prefWidth="976"
-                          maxWidth="976"
-                          minHeight="200"
-                          prefHeight="200"
-                          maxHeight="200">
-                        <VBox spacing="16"
-                              styleClass="panel-white-24-12-border"
-                              minWidth="470"
-                              prefWidth="470"
-                              maxWidth="470"
-                              minHeight="180"
-                              prefHeight="180"
-                              maxHeight="180">
+                    <!-- FOUR MAIN ACTIONS -->
+                    <GridPane hgap="24" vgap="24">
+                        <columnConstraints>
+                            <ColumnConstraints percentWidth="50" minWidth="0" hgrow="ALWAYS"/>
+                            <ColumnConstraints percentWidth="50" minWidth="0" hgrow="ALWAYS"/>
+                        </columnConstraints>
+
+                        <VBox GridPane.columnIndex="0"
+                              GridPane.rowIndex="0"
+                              spacing="16"
+                              minWidth="0"
+                              minHeight="200"
+                              style="-fx-background-color: white; -fx-background-radius: 12; -fx-border-color: #DDE3EB; -fx-border-radius: 12;">
+                            <padding>
+                                <Insets top="24" right="24" bottom="24" left="24"/>
+                            </padding>
+
                             <Label text="Find a shelter"
-                                   styleClass="design-label, text-21-semibold-navy"
                                    wrapText="true"
-                                   alignment="TOP_LEFT"
-                                   textOverrun="CLIP"
-                                   minWidth="422"
-                                   prefWidth="422"
-                                   maxWidth="422"
-                                   minHeight="30"
-                                   prefHeight="30"
-                                   maxHeight="30"/>
+                                   style="-fx-text-fill: #10182C; -fx-font-size: 21px; -fx-font-weight: bold;"/>
 
                             <Label text="Browse shelter locations, status and capacity."
-                                   styleClass="design-label, text-15-regular-muted"
                                    wrapText="true"
-                                   alignment="TOP_LEFT"
-                                   textOverrun="CLIP"
-                                   minWidth="422"
-                                   prefWidth="422"
-                                   maxWidth="422"
-                                   minHeight="24"
-                                   prefHeight="24"
-                                   maxHeight="24"/>
+                                   style="-fx-text-fill: #637084; -fx-font-size: 15px;"/>
+
+                            <Region VBox.vgrow="ALWAYS"/>
 
                             <Button text="Find shelters"
-                                    userData="Nearby shelters"
-                                    styleClass="primary-button"
-                                    minHeight="46"
-                                    prefHeight="46"
-                                    maxHeight="46"/>
+                                    wrapText="true"
+                                    onAction="#goToShelters"
+                                    style="-fx-background-color: #10182C; -fx-background-radius: 8; -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold; -fx-padding: 12 20; -fx-cursor: hand;"/>
                         </VBox>
 
-                        <VBox spacing="16"
-                              styleClass="panel-white-24-12-border"
-                              minWidth="470"
-                              prefWidth="470"
-                              maxWidth="470"
-                              minHeight="180"
-                              prefHeight="180"
-                              maxHeight="180">
+                        <VBox GridPane.columnIndex="1"
+                              GridPane.rowIndex="0"
+                              spacing="16"
+                              minWidth="0"
+                              minHeight="200"
+                              style="-fx-background-color: white; -fx-background-radius: 12; -fx-border-color: #DDE3EB; -fx-border-radius: 12;">
+                            <padding>
+                                <Insets top="24" right="24" bottom="24" left="24"/>
+                            </padding>
+
                             <Label text="Request help"
-                                   styleClass="design-label, text-21-semibold-navy"
                                    wrapText="true"
-                                   alignment="TOP_LEFT"
-                                   textOverrun="CLIP"
-                                   minWidth="422"
-                                   prefWidth="422"
-                                   maxWidth="422"
-                                   minHeight="30"
-                                   prefHeight="30"
-                                   maxHeight="30"/>
+                                   style="-fx-text-fill: #10182C; -fx-font-size: 21px; -fx-font-weight: bold;"/>
 
                             <Label text="Tell the team what your household needs."
-                                   styleClass="design-label, text-15-regular-muted"
                                    wrapText="true"
-                                   alignment="TOP_LEFT"
-                                   textOverrun="CLIP"
-                                   minWidth="422"
-                                   prefWidth="422"
-                                   maxWidth="422"
-                                   minHeight="24"
-                                   prefHeight="24"
-                                   maxHeight="24"/>
+                                   style="-fx-text-fill: #637084; -fx-font-size: 15px;"/>
+
+                            <Region VBox.vgrow="ALWAYS"/>
 
                             <Button text="Request assistance"
-                                    userData="Request volunteer help"
+                                    wrapText="true"
                                     onAction="#goToAssistanceRequest"
-                                    styleClass="primary-button"
-                                    minHeight="46"
-                                    prefHeight="46"
-                                    maxHeight="46"/>
+                                    style="-fx-background-color: #10182C; -fx-background-radius: 8; -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold; -fx-padding: 12 20; -fx-cursor: hand;"/>
                         </VBox>
-                    </HBox>
 
-                    <HBox spacing="24"
-                          minWidth="976"
-                          prefWidth="976"
-                          maxWidth="976"
-                          minHeight="200"
-                          prefHeight="200"
-                          maxHeight="200">
-                        <VBox spacing="16"
-                              styleClass="panel-white-24-12-border"
-                              minWidth="470"
-                              prefWidth="470"
-                              maxWidth="470"
-                              minHeight="180"
-                              prefHeight="180"
-                              maxHeight="180">
+                        <VBox GridPane.columnIndex="0"
+                              GridPane.rowIndex="1"
+                              spacing="16"
+                              minWidth="0"
+                              minHeight="200"
+                              style="-fx-background-color: white; -fx-background-radius: 12; -fx-border-color: #DDE3EB; -fx-border-radius: 12;">
+                            <padding>
+                                <Insets top="24" right="24" bottom="24" left="24"/>
+                            </padding>
+
                             <Label text="Help your neighbors"
-                                   styleClass="design-label, text-21-semibold-navy"
                                    wrapText="true"
-                                   alignment="TOP_LEFT"
-                                   textOverrun="CLIP"
-                                   minWidth="422"
-                                   prefWidth="422"
-                                   maxWidth="422"
-                                   minHeight="30"
-                                   prefHeight="30"
-                                   maxHeight="30"/>
+                                   style="-fx-text-fill: #10182C; -fx-font-size: 21px; -fx-font-weight: bold;"/>
 
                             <Label text="Browse requests and coordinate your next visit."
-                                   styleClass="design-label, text-15-regular-muted"
                                    wrapText="true"
-                                   alignment="TOP_LEFT"
-                                   textOverrun="CLIP"
-                                   minWidth="422"
-                                   prefWidth="422"
-                                   maxWidth="422"
-                                   minHeight="24"
-                                   prefHeight="24"
-                                   maxHeight="24"/>
+                                   style="-fx-text-fill: #637084; -fx-font-size: 15px;"/>
+
+                            <Region VBox.vgrow="ALWAYS"/>
 
                             <Button text="Browse requests"
-                                    userData="Browse requests"
-                                    styleClass="primary-button"
-                                    minHeight="46"
-                                    prefHeight="46"
-                                    maxHeight="46"/>
+                                    wrapText="true"
+                                    onAction="#goToRequests"
+                                    style="-fx-background-color: #10182C; -fx-background-radius: 8; -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold; -fx-padding: 12 20; -fx-cursor: hand;"/>
                         </VBox>
 
-                        <VBox spacing="16"
-                              styleClass="panel-white-24-12-border"
-                              minWidth="470"
-                              prefWidth="470"
-                              maxWidth="470"
-                              minHeight="180"
-                              prefHeight="180"
-                              maxHeight="180">
+                        <VBox GridPane.columnIndex="1"
+                              GridPane.rowIndex="1"
+                              spacing="16"
+                              minWidth="0"
+                              minHeight="200"
+                              style="-fx-background-color: white; -fx-background-radius: 12; -fx-border-color: #DDE3EB; -fx-border-radius: 12;">
+                            <padding>
+                                <Insets top="24" right="24" bottom="24" left="24"/>
+                            </padding>
+
                             <Label text="Become a volunteer"
-                                   styleClass="design-label, text-21-semibold-navy"
                                    wrapText="true"
-                                   alignment="TOP_LEFT"
-                                   textOverrun="CLIP"
-                                   minWidth="422"
-                                   prefWidth="422"
-                                   maxWidth="422"
-                                   minHeight="30"
-                                   prefHeight="30"
-                                   maxHeight="30"/>
+                                   style="-fx-text-fill: #10182C; -fx-font-size: 21px; -fx-font-weight: bold;"/>
 
                             <Label text="Create a profile and offer help."
-                                   styleClass="design-label, text-15-regular-muted"
                                    wrapText="true"
-                                   alignment="TOP_LEFT"
-                                   textOverrun="CLIP"
-                                   minWidth="422"
-                                   prefWidth="422"
-                                   maxWidth="422"
-                                   minHeight="24"
-                                   prefHeight="24"
-                                   maxHeight="24"/>
+                                   style="-fx-text-fill: #637084; -fx-font-size: 15px;"/>
+
+                            <Region VBox.vgrow="ALWAYS"/>
 
                             <Button text="Join the program"
-                                    userData="Volunteer application"
+                                    wrapText="true"
                                     onAction="#goToVolunteerApplication"
-                                    styleClass="primary-button"
-                                    minHeight="46"
-                                    prefHeight="46"
-                                    maxHeight="46"/>
+                                    style="-fx-background-color: #10182C; -fx-background-radius: 8; -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold; -fx-padding: 12 20; -fx-cursor: hand;"/>
                         </VBox>
-                    </HBox>
+                    </GridPane>
 
-                    <VBox spacing="8"
-                          styleClass="panel-white-24-24-9-24-8-border"
-                          minWidth="976"
-                          prefWidth="976"
-                          maxWidth="976"
-                          minHeight="148"
-                          prefHeight="148"
-                          maxHeight="148">
+                    <!-- REQUEST TRACKING -->
+                    <VBox spacing="12"
+                          style="-fx-background-color: white; -fx-background-radius: 12; -fx-border-color: #DDE3EB; -fx-border-radius: 12;">
+                        <padding>
+                            <Insets top="24" right="24" bottom="24" left="24"/>
+                        </padding>
+
                         <Label text="Already asked for help?"
-                               styleClass="design-label, text-20-semibold-navy"
                                wrapText="true"
-                               alignment="TOP_LEFT"
-                               textOverrun="CLIP"
-                               minHeight="29"
-                               prefHeight="29"
-                               maxHeight="29"/>
+                               style="-fx-text-fill: #10182C; -fx-font-size: 20px; -fx-font-weight: bold;"/>
 
-                        <Label text="Sign in to check your request status and see the next steps."
-                               styleClass="design-label, text-15-regular-muted"
+                        <Label text="Check your request status and see the next steps."
                                wrapText="true"
-                               alignment="TOP_LEFT"
-                               textOverrun="CLIP"
-                               minHeight="22"
-                               prefHeight="22"
-                               maxHeight="22"/>
+                               style="-fx-text-fill: #637084; -fx-font-size: 15px;"/>
 
-                        <Button text="Sign in to track a request"
-                                userData="Sign in"
-                                styleClass="primary-button"
-                                minHeight="46"
-                                prefHeight="46"
-                                maxHeight="46"/>
+                        <Button text="Track my requests"
+                                style="-fx-background-color: #10182C; -fx-background-radius: 8; -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold; -fx-padding: 12 20; -fx-cursor: hand;"/>
                     </VBox>
                 </VBox>
             </content>

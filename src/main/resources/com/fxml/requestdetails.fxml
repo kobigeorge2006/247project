@@ -6,16 +6,19 @@
 
 <BorderPane xmlns="http://javafx.com/javafx/21"
             xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.controllers.ReliefScreensController"
             stylesheets="@styles.css"
             prefWidth="1280"
             prefHeight="960"
             styleClass="app-root">
+
     <left>
         <VBox styleClass="sidebar"
               spacing="20"
               minWidth="224"
               prefWidth="224"
               maxWidth="224">
+
             <Label text="CHH"
                    styleClass="design-label, text-30-semibold-white"
                    wrapText="true"
@@ -44,6 +47,7 @@
                   minHeight="400"
                   prefHeight="400"
                   maxHeight="400">
+
                 <Label text="FIND SUPPORT"
                        styleClass="design-label, text-10-semibold-99ACC8"
                        wrapText="true"
@@ -54,7 +58,8 @@
                        maxHeight="15"/>
 
                 <Button text="Home"
-                        userData="Home"
+                        userData="home"
+                        onAction="#navigate"
                         styleClass="nav-button"
                         minWidth="176"
                         prefWidth="176"
@@ -64,7 +69,8 @@
                         maxHeight="46"/>
 
                 <Button text="Find shelter"
-                        userData="Nearby shelters"
+                        userData="shelters"
+                        onAction="#navigate"
                         styleClass="nav-button"
                         minWidth="176"
                         prefWidth="176"
@@ -74,7 +80,8 @@
                         maxHeight="46"/>
 
                 <Button text="Storm updates"
-                        userData="Storm updates"
+                        userData="storms"
+                        onAction="#navigate"
                         styleClass="nav-button"
                         minWidth="176"
                         prefWidth="176"
@@ -93,7 +100,8 @@
                        maxHeight="15"/>
 
                 <Button text="Browse requests"
-                        userData="Browse requests"
+                        userData="requests"
+                        onAction="#navigate"
                         styleClass="nav-button, nav-button-selected"
                         minWidth="176"
                         prefWidth="176"
@@ -103,7 +111,8 @@
                         maxHeight="46"/>
 
                 <Button text="My requests"
-                        userData="My requests"
+                        userData="my-requests"
+                        onAction="#navigate"
                         styleClass="nav-button"
                         minWidth="176"
                         prefWidth="176"
@@ -113,7 +122,8 @@
                         maxHeight="46"/>
 
                 <Button text="Volunteer program"
-                        userData="Volunteer application"
+                        userData="volunteer"
+                        onAction="#navigate"
                         styleClass="nav-button"
                         minWidth="176"
                         prefWidth="176"
@@ -134,6 +144,7 @@
                   minHeight="95"
                   prefHeight="95"
                   maxHeight="95">
+
                 <Label text="YOUR ACCOUNT"
                        styleClass="design-label, text-10-semibold-caption"
                        wrapText="true"
@@ -144,7 +155,8 @@
                        maxHeight="15"/>
 
                 <Hyperlink text="Sign in / Register"
-                           userData="Sign in"
+                           onAction="#navigate"
+                           userData="login"
                            styleClass="text-link"/>
             </VBox>
 
@@ -167,12 +179,14 @@
                     hbarPolicy="AS_NEEDED"
                     vbarPolicy="AS_NEEDED"
                     styleClass="page-scroll">
+
             <content>
                 <VBox spacing="24"
                       minWidth="1056"
                       prefWidth="1056"
                       minHeight="960"
                       styleClass="main-content">
+
                     <Label text="CAROLINA HURRICANE HELPER  /  REQUEST DETAILS"
                            styleClass="design-label, text-11-semibold-muted"
                            wrapText="true"
@@ -213,6 +227,7 @@
                           minHeight="200"
                           prefHeight="200"
                           maxHeight="200">
+
                         <VBox spacing="16"
                               styleClass="panel-white-24-12-border"
                               minWidth="470"
@@ -221,6 +236,7 @@
                               minHeight="180"
                               prefHeight="180"
                               maxHeight="180">
+
                             <Label text="Linked shelter check-in"
                                    styleClass="design-label, text-21-semibold-navy"
                                    wrapText="true"
@@ -254,6 +270,7 @@
                               minHeight="180"
                               prefHeight="180"
                               maxHeight="180">
+
                             <Label text="Request information"
                                    styleClass="design-label, text-21-semibold-navy"
                                    wrapText="true"
@@ -288,6 +305,7 @@
                           minHeight="180"
                           prefHeight="180"
                           maxHeight="180">
+
                         <Label text="Request and contact"
                                styleClass="design-label, text-21-semibold-navy"
                                wrapText="true"
@@ -314,17 +332,20 @@
                     </VBox>
 
                     <Button text="View assignment"
-                            userData="Request claimed"
+                            onAction="#navigate"
+                            userData="request-assigned"
                             styleClass="primary-button"
                             minHeight="46"
                             prefHeight="46"
                             maxHeight="46"/>
 
                     <Hyperlink text="Back to requests"
-                               userData="Browse requests"
+                               onAction="#navigate"
+                               userData="requests"
                                styleClass="text-link"/>
                 </VBox>
             </content>
         </ScrollPane>
     </center>
+
 </BorderPane>

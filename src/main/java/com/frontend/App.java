@@ -18,7 +18,7 @@ public class App extends Application {
     @Override
     public void start(Stage stage) throws IOException {
         FXMLLoader loader = new FXMLLoader(
-                App.class.getResource("/com/relief/login.fxml")
+                App.class.getResource("/com/fxml/login.fxml")
         );
 
         Parent root = loader.load();
@@ -43,7 +43,7 @@ public class App extends Application {
 
     private static Parent loadFXML(String fxml) throws IOException {
         FXMLLoader fxmlLoader = new FXMLLoader(
-                App.class.getResource("/com/relief/" + fxml + ".fxml"));
+                App.class.getResource("/com/fxml/" + fxml + ".fxml"));
         return fxmlLoader.load();
     }
 

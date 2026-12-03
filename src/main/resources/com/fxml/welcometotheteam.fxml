@@ -6,7 +6,7 @@
 <BorderPane xmlns:fx="http://javafx.com/fxml/1"
             fx:controller="com.controllers.ReliefScreensController"
             prefWidth="1100" prefHeight="800"
-            stylesheets="@relief-screens.css">
+            stylesheets="@styles.css">
 
     <left>
         <fx:include source="sidebar.fxml"/>
@@ -17,45 +17,40 @@
             <content>
                 <VBox spacing="24" styleClass="page">
 
-                    <Label text="CAROLINA HURRICANE HELPER / UPDATE RECEIVED"
+                    <Label text="CAROLINA HURRICANE HELPER / WELCOME TO THE TEAM"
                            styleClass="breadcrumb"/>
 
-                    <Label text="Update received"
+                    <Label text="Welcome to the team"
                            styleClass="page-title"/>
 
-                    <Label text="Prototype confirmation; no JSON record was changed."
-                           wrapText="true" styleClass="body-copy"/>
+                    <Label text="Volunteer record: Rosa Delgado."
+                           styleClass="body-copy"/>
 
                     <VBox spacing="10" styleClass="notice">
-
-                        <Label fx:id="currentStatusLabel"
-                               text="Current preview status: ASSIGNED"
+                        <Label text="Volunteer: Yes"
                                styleClass="card-title"/>
 
-                        <Label text="Your preview update is kept for this run only. No email notification was sent."
+                        <Label text="Username: rdelgado • Email: RDelgado@email.com"
                                wrapText="true"
                                styleClass="body-copy"/>
-
                     </VBox>
 
                     <VBox spacing="14" styleClass="card">
-
-                        <Label text="Keep track of your request"
+                        <Label text="Start with a nearby request"
                                styleClass="card-title"/>
 
-                        <Label fx:id="updatedMessageLabel"
+                        <Label text="Assigned request: MEDICAL • HIGH • Sophie needs medical assistance."
                                wrapText="true"
                                styleClass="body-copy"/>
-
                     </VBox>
 
-                    <Button text="Back to my requests"
-                            userData="my-requests"
+                    <Button text="Browse requests"
+                            userData="browse-requests"
                             onAction="#navigate"
                             styleClass="primary"/>
 
-                    <Button text="View or edit preview update"
-                            userData="updaterequest"
+                    <Button text="View assigned request"
+                            userData="requestdetails"
                             onAction="#navigate"
                             styleClass="text-link"/>
 
