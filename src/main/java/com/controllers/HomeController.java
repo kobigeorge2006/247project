@@ -31,6 +31,21 @@ public class HomeController {
     @FXML
     private void goToShelters() {
         try {
+            App.setRoot("NearByShelters");
+        } catch (IOException exception) {
+            System.err.println("Unable to open nearby shelters: "
+                    + exception.getMessage());
+            Alert alert = new Alert(Alert.AlertType.ERROR);
+            alert.setTitle("Shelters unavailable");
+            alert.setHeaderText("Unable to open nearby shelters.");
+            alert.setContentText(exception.getMessage());
+            alert.showAndWait();
+        }
+    }
+
+    @FXML
+    private void goToMap() {
+        try {
             App.setRoot("map_view");
         } catch (IOException exception) {
             System.err.println("Unable to open the shelter map: "

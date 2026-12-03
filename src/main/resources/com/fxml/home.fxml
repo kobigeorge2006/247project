@@ -267,7 +267,7 @@
                                style="-fx-text-fill: #637084; -fx-font-size: 15px;"/>
 
                         <Button text="Shelter map"
-                                onAction="#goToShelters"
+                                onAction="#goToMap"
                                 style="-fx-background-color: #10182C; -fx-background-radius: 8; -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold; -fx-padding: 12 20; -fx-cursor: hand;"/>
                     </VBox>
                 </VBox>
