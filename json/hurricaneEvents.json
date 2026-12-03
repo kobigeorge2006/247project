@@ -1,10 +1,10 @@
 [
     {
-    "id": "9c858901-8a57-4791-81fe-4c455b099bc9",
-    "status": "active",  
-    "location": "Florida, USA",
-    "maxWindSpeed": 150,
-    "forcastPath": "North"   
+        "id": "9c858901-8a57-4791-81fe-4c455b099bc9",
+        "status": "active",
+        "location": "Florida, USA",
+        "maxWindSpeed": 150,
+        "forcastPath": "North"
     },
     {
         "id": "2d7f3b6a-4c96-4f1d-a592-7e652d4da6ab",
@@ -12,5 +12,47 @@
         "location": "Texas, USA",
         "maxWindSpeed": 120,
         "forcastPath": "West"
+    },
+    {
+        "id": "e73142a9-8d65-4c10-b392-71f04e5a6d28",
+        "status": "not-active",
+        "location": "Louisiana, USA",
+        "maxWindSpeed": 0,
+        "forcastPath": "N/A"
+    },
+    {
+        "id": "a59d8036-27b4-4e91-9c62-3f718da045be",
+        "status": "not-active",
+        "location": "North Carolina, USA",
+        "maxWindSpeed": 0,
+        "forcastPath": "N/A"
+    },
+    {
+        "id": "6c14f890-b3a7-42d5-a168-90e2c74b53fd",
+        "status": "not-active",
+        "location": "South Carolina, USA",
+        "maxWindSpeed": 0,
+        "forcastPath": "N/A"
+    },
+    {
+        "id": "d80a3952-61e4-47bc-8f29-a537c06e12bd",
+        "status": "not-active",
+        "location": "Alabama, USA",
+        "maxWindSpeed": 0,
+        "forcastPath": "N/A"
+    },
+    {
+        "id": "42b91f7c-a608-4d35-b2e9-75c0138fa624",
+        "status": "not-active",
+        "location": "Georgia, USA",
+        "maxWindSpeed": 0,
+        "forcastPath": "N/A"
+    },
+    {
+        "id": "9f263c81-5a70-4eb6-93d4-c8216a07bf59",
+        "status": "not-active",
+        "location": "Mississippi, USA",
+        "maxWindSpeed": 0,
+        "forcastPath": "N/A"
     }
 ]
