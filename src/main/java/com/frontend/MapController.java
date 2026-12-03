@@ -22,6 +22,12 @@ public class MapController {
 
     @FXML
     private void initialize() {
+        Address userAddress = new Address(
+            "1 Vendue Range",
+            "Charleston",
+            "SC",
+            "29401"
+    );
         loadMapPage();
         webView.getEngine().getLoadWorker().stateProperty().addListener(
                 (observable, oldState, newState) -> {
@@ -38,6 +44,7 @@ public class MapController {
                     }
                 }
         );
+        showAddressOnMap(userAddress);
     }
 
     /**
@@ -98,7 +105,7 @@ public class MapController {
     }
 
     private void loadMapPage() {
-        String mapPage = MapController.class
+        String mapPage = App.class
                 .getResource("map.html")
                 .toExternalForm();
 
