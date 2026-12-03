@@ -262,11 +262,12 @@
                                wrapText="true"
                                style="-fx-text-fill: #10182C; -fx-font-size: 20px; -fx-font-weight: bold;"/>
 
-                        <Label text="Check your request status and see the next steps."
+                        <Label text="See a map of nearby shelters."
                                wrapText="true"
                                style="-fx-text-fill: #637084; -fx-font-size: 15px;"/>
 
-                        <Button text="Track my requests"
+                        <Button text="Shelter map"
+                                onAction="#goToShelters"
                                 style="-fx-background-color: #10182C; -fx-background-radius: 8; -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold; -fx-padding: 12 20; -fx-cursor: hand;"/>
                     </VBox>
                 </VBox>

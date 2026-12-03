@@ -4,6 +4,7 @@ import java.io.IOException;
 
 import com.frontend.App;
 
+import javafx.scene.control.Alert;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Parent;
@@ -28,8 +29,18 @@ public class HomeController {
     }
 
     @FXML
-    private void goToShelters() throws IOException {
-        App.setRoot("NearByShelters");
+    private void goToShelters() {
+        try {
+            App.setRoot("map_view");
+        } catch (IOException exception) {
+            System.err.println("Unable to open the shelter map: "
+                    + exception.getMessage());
+            Alert alert = new Alert(Alert.AlertType.ERROR);
+            alert.setTitle("Map unavailable");
+            alert.setHeaderText("Unable to open the shelter map.");
+            alert.setContentText(exception.getMessage());
+            alert.showAndWait();
+        }
     }
 
     @FXML
