@@ -1,6 +1,6 @@
 package com.controllers;
 
-
+import com.frontend.App;
 import javafx.beans.property.SimpleStringProperty;
 import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;
@@ -10,6 +10,7 @@ import javafx.scene.control.TableColumn;
 import javafx.scene.control.TableView;
 import javafx.scene.control.TextField;
 
+import java.io.IOException;
 import java.util.Locale;
 
 public class StormUpdatesController {
@@ -34,6 +35,16 @@ public class StormUpdatesController {
 
     @FXML
     private Label resultsLabel;
+
+    @FXML
+    private void goHome() throws IOException {
+        App.setRoot("home");
+    }
+
+    @FXML
+    private void goToShelters() throws IOException {
+        App.setRoot("NearByShelters");
+    }
 
     // Sample records from your design.
     private final ObservableList<StormEvent> allEvents =

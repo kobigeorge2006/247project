@@ -7,6 +7,7 @@
 
 <BorderPane xmlns="http://javafx.com/javafx/21"
             xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.controllers.AssistanceRequestController"
             stylesheets="@styles.css"
             prefWidth="1280"
             prefHeight="960"
@@ -45,18 +46,21 @@
 
                 <Button text="Home"
                         userData="Home"
+                        onAction="#navigate"
                         styleClass="nav-button, nav-button-selected"
                         minWidth="176" prefWidth="176" maxWidth="176"
                         minHeight="46" prefHeight="46" maxHeight="46"/>
 
                 <Button text="Find shelter"
                         userData="Nearby shelters"
+                        onAction="#navigate"
                         styleClass="nav-button"
                         minWidth="176" prefWidth="176" maxWidth="176"
                         minHeight="46" prefHeight="46" maxHeight="46"/>
 
                 <Button text="Storm updates"
                         userData="Storm updates"
+                        onAction="#navigate"
                         styleClass="nav-button"
                         minWidth="176" prefWidth="176" maxWidth="176"
                         minHeight="46" prefHeight="46" maxHeight="46"/>
@@ -70,18 +74,21 @@
 
                 <Button text="Browse requests"
                         userData="Browse requests"
+                        onAction="#navigate"
                         styleClass="nav-button"
                         minWidth="176" prefWidth="176" maxWidth="176"
                         minHeight="46" prefHeight="46" maxHeight="46"/>
 
                 <Button text="My requests"
                         userData="My requests"
+                        onAction="#navigate"
                         styleClass="nav-button"
                         minWidth="176" prefWidth="176" maxWidth="176"
                         minHeight="46" prefHeight="46" maxHeight="46"/>
 
                 <Button text="Volunteer program"
                         userData="Volunteer application"
+                        onAction="#navigate"
                         styleClass="nav-button"
                         minWidth="176" prefWidth="176" maxWidth="176"
                         minHeight="46" prefHeight="46" maxHeight="46"/>
@@ -103,6 +110,7 @@
 
                 <Hyperlink text="Sign in / Register"
                            userData="Sign in"
+                           onAction="#navigate"
                            styleClass="text-link"/>
             </VBox>
 
@@ -224,7 +232,7 @@
                             <Label text="Location where help is needed"
                                    styleClass="design-label, text-14-semibold-navy"/>
 
-                            <TextField fx:id="location"
+                            <TextField fx:id="helpLocation"
                                        editable="true"
                                        promptText="e.g. 123 Main St, Columbia, SC 29201"
                                        accessibleText="Location where help is needed"
@@ -268,15 +276,13 @@
                                        maxHeight="48"/>
                         </VBox>
 
-                        <!--
-                            Future application logic supplies:
-                            id, assignedVolunteer, messages, and status.
+                        <Label fx:id="formStatus"
+                               wrapText="true"
+                               styleClass="design-label, text-14-regular-navy"/>
 
-                            All text inputs start empty.
-                            This button has no event handler.
-                        -->
                         <Button fx:id="submitRequestButton"
                                 text="Submit request"
+                                onAction="#submitRequest"
                                 styleClass="primary-button"
                                 minHeight="46"
                                 prefHeight="46"

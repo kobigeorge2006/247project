@@ -1,1 +1,28 @@
-[{"severity":"HIGH","hasPet":false,"address":"123 Main St, Columbia, SC 29201","assignedVolunteer":null,"contactInfo":"8035551234","aidCategory":"MEDICAL","messages":[],"location":"123 Main St, Columbia, SC 29201","id":"c87d3e12-6b94-4f0a-a528-91de73b406fc","message":"Need medical assistance","status":"SUBMITTED"},{"severity":"HIGH","hasPet":true,"address":"247 Palmetto Harbor Lane, Charleston, SC 29403","assignedVolunteer":"rdelgado","contactInfo":"John Carter | 301-123-4565 | JCarter@gmail.com","aidCategory":"MEDICAL","messages":[],"location":"247 Palmetto Harbor Lane, Charleston, SC 29403","id":"7e8a2c49-6f13-4b95-a0d7-3c826f914e52","message":"Sophie needs medical assistance.","status":"ASSIGNED"}]
+[
+    {
+        "severity": "HIGH",
+        "hasPet": false,
+        "address": "123 Main St, Columbia, SC 29201",
+        "assignedVolunteer": null,
+        "contactInfo": "8035551234",
+        "aidCategory": "MEDICAL",
+        "messages": [],
+        "location": "123 Main St, Columbia, SC 29201",
+        "id": "c87d3e12-6b94-4f0a-a528-91de73b406fc",
+        "message": "Need medical assistance",
+        "status": "SUBMITTED"
+    },
+    {
+        "severity": "HIGH",
+        "hasPet": false,
+        "address": "123, ,  ",
+        "assignedVolunteer": null,
+        "contactInfo": "1223304044",
+        "aidCategory": "PHYSICAL",
+        "messages": [],
+        "location": "423, ,  ",
+        "id": "d9d35f86-1138-4eb3-a32f-9bf927c8c165",
+        "message": "medical",
+        "status": "SUBMITTED"
+    }
+]
