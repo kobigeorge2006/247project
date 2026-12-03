@@ -44,12 +44,14 @@
 
                 <Button text="Home"
                         userData="Home"
+                        onAction="#goHome"
                         styleClass="nav-button, nav-button-selected"
                         minWidth="176" prefWidth="176" maxWidth="176"
                         minHeight="46" prefHeight="46" maxHeight="46"/>
 
                 <Button text="Find shelter"
                         userData="Nearby shelters"
+                        onAction="#goToShelters"
                         styleClass="nav-button"
                         minWidth="176" prefWidth="176" maxWidth="176"
                         minHeight="46" prefHeight="46" maxHeight="46"/>

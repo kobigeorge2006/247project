@@ -63,6 +63,11 @@ public class AssistanceRequestSubmittedController {
         App.setRoot("home");
     }
 
+    @FXML
+    private void goToShelters() throws IOException {
+        App.setRoot("NearByShelters");
+    }
+
     private String formatAddress(Address address) {
         StringBuilder formatted = new StringBuilder();
         appendAddressPart(formatted, address.getStreet());

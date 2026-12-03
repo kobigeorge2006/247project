@@ -15,6 +15,11 @@ import javafx.scene.Parent;
 public class HomeController {
 
     @FXML
+    private void goHome() throws IOException {
+        App.setRoot("home");
+    }
+
+    @FXML
     private void goToAssistanceRequest() throws IOException {
         FXMLLoader loader = App.createFXMLLoader(
                 "/com/fxml/assistancerequest.fxml");

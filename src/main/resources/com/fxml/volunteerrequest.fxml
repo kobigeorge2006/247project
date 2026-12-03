@@ -55,7 +55,8 @@
                        maxHeight="15"/>
 
                 <Button text="Home"
-                        userData="Home"
+                        userData="home"
+                        onAction="#navigate"
                         styleClass="nav-button"
                         minWidth="176"
                         prefWidth="176"
@@ -66,6 +67,7 @@
 
                 <Button text="Find shelter"
                         userData="Nearby shelters"
+                        onAction="#navigate"
                         styleClass="nav-button"
                         minWidth="176"
                         prefWidth="176"

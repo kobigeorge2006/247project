@@ -41,7 +41,8 @@ public class ReliefScreensController {
 
         switch (destination) {
             case "home" -> App.setRoot("home");
-            case "shelters" -> App.setRoot("NearByShelters");
+            case "shelters", "Nearby shelters" ->
+                    App.setRoot("NearByShelters");
             case "stormupdates", "storms" -> App.setRoot("stormupdates");
             case "browse-requests", "my-requests", "requests" ->
                     App.setRoot("requests");

@@ -22,6 +22,16 @@ public class LoginController {
     private Label statusLabel;
 
     @FXML
+    private void goHome() throws IOException {
+        App.setRoot("home");
+    }
+
+    @FXML
+    private void goToShelters() throws IOException {
+        App.setRoot("NearByShelters");
+    }
+
+    @FXML
     private void handleLogin() throws IOException {
         boolean success = system.logIn(
             txt_username.getText(),

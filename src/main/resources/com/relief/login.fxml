@@ -34,12 +34,14 @@
                        style="-fx-text-fill: #99ACC8; -fx-font-size: 10px; -fx-font-weight: bold;"/>
 
                 <Button text="Home"
+                        onAction="#goHome"
                         maxWidth="Infinity"
                         prefHeight="46"
                         alignment="CENTER_LEFT"
                         style="-fx-background-color: transparent; -fx-text-fill: #D4DDEE; -fx-font-size: 14px; -fx-padding: 0 12; -fx-cursor: hand;"/>
 
                 <Button text="Find shelter"
+                        onAction="#goToShelters"
                         maxWidth="Infinity"
                         prefHeight="46"
                         alignment="CENTER_LEFT"
