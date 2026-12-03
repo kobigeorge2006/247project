@@ -33,6 +33,14 @@ public class App extends Application {
         scene.setRoot(loadFXML(fxml));
     }
 
+    public static void setRoot(Parent root) {
+        scene.setRoot(root);
+    }
+
+    public static FXMLLoader createFXMLLoader(String resource) {
+        return new FXMLLoader(App.class.getResource(resource));
+    }
+
     private static Parent loadFXML(String fxml) throws IOException {
         FXMLLoader fxmlLoader = new FXMLLoader(
                 App.class.getResource("/com/relief/" + fxml + ".fxml"));
