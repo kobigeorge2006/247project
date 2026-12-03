@@ -29,11 +29,21 @@
             <Label text="FIND SUPPORT"
                    style="-fx-text-fill: #a8b8d1;"/>
 
-            <Label text="Home"
-                   style="-fx-text-fill: #d1d9e7;"/>
+            <Button text="Home"
+                    onAction="#goHome"
+                    maxWidth="Infinity"
+                    style="-fx-background-color: transparent;
+                           -fx-text-fill: #d1d9e7;
+                           -fx-padding: 12;
+                           -fx-alignment: CENTER_LEFT;"/>
 
-            <Label text="Find shelter"
-                   style="-fx-text-fill: #d1d9e7;"/>
+            <Button text="Find shelter"
+                    onAction="#goToShelters"
+                    maxWidth="Infinity"
+                    style="-fx-background-color: transparent;
+                           -fx-text-fill: #d1d9e7;
+                           -fx-padding: 12;
+                           -fx-alignment: CENTER_LEFT;"/>
 
             <Button text="Storm updates"
                     maxWidth="Infinity"

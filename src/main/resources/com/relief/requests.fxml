@@ -9,9 +9,14 @@
 <BorderPane xmlns="http://javafx.com/javafx"
             xmlns:fx="http://javafx.com/fxml/1"
             fx:controller="com.controllers.ReliefScreensController"
+            stylesheets="@styles.css"
             prefWidth="900"
             prefHeight="650"
             style="-fx-background-color: #F4F6F9; -fx-font-family: 'System';">
+    <left>
+        <fx:include source="sidebar.fxml"/>
+    </left>
+
     <center>
         <VBox alignment="CENTER_LEFT"
               spacing="18"
